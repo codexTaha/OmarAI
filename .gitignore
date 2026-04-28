@@ -1,0 +1,19 @@
+# Node / Next / frontend
+node_modules/
+.next/
+.out/
+dist/
+.cache/
+
+# Python / backend
+venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+
+# Ngrok archive / secrets / misc
+ngrok-v3-stable-linux-amd64.tgz
+secrets/
+*.log
+.DS_Store
